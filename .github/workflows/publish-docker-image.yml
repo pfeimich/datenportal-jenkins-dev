@@ -25,7 +25,7 @@ env:
   IMAGE_NAME: datenportal-jenkins:ci
   DOCKERHUB_IMAGE: pfeimich/datenportal-jenkins
   PLUGIN_GROUP: ch.so.agi.jenkins
-  PLUGIN_ARTIFACT: jenkins-gretl-datenportal-plugin
+  PLUGIN_ARTIFACT: jenkins-gretl-dateninfrastructure-plugin
   THEMEN_REPO_URL: https://github.com/sogis/datenportal-themenrepo.git
   THEMEN_REPO_DIR: ${{ github.workspace }}/../datenportal-themenrepo
 
