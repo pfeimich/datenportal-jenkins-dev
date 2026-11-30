@@ -1,4 +1,4 @@
-ARG JENKINS_IMAGE=jenkins/jenkins:2.555.2-lts-jdk21
+ARG JENKINS_IMAGE=jenkins/jenkins:2.555.3-lts-jdk21
 # TODO: JENKINS_IMAGE auf neuesten 2.5xx-lts-jdk21-Tag heben (fixt u. a. netty 4.1.53.Final, bcprov 1.83)
 FROM ${JENKINS_IMAGE}
 
