@@ -24,7 +24,6 @@ ENV TZ=Europe/Zurich \
 
 RUN apt-get update \
     && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends ca-certificates curl git tar tzdata \
-    && DEBIAN_FRONTEND=noninteractive apt-get upgrade -y --no-install-recommends \
     && ln -snf "/usr/share/zoneinfo/${TZ}" /etc/localtime \
     && echo "${TZ}" > /etc/timezone \
     && rm -rf /var/lib/apt/lists/* \
